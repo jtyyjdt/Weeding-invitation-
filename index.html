@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#21152b" />
+  <title>Khushi & Abhisek | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music">♫ <span>Music off</span></button>
+
+  <main>
+    <section class="cover-screen" id="coverScreen">
+      <div class="cover-flower">✦</div>
+      <div class="book" id="book" role="button" tabindex="0" aria-label="Open wedding invitation">
+        <div class="book-spine"></div>
+        <div class="book-cover">
+          <span class="cover-kicker">THE WEDDING INVITATION</span>
+          <div class="cover-emblem">❦</div>
+          <h1>Khushi <i>&</i><br>Abhisek</h1>
+          <span class="cover-date">19 · JANUARY · 2027</span>
+          <span class="cover-tap">TAP TO OPEN</span>
+        </div>
+      </div>
+      <p class="cover-note">A celebration of love, family & forever</p>
+    </section>
+
+    <div class="invitation hidden" id="invitation">
+      <section class="hero section-pad">
+        <div class="ornament">❦</div>
+        <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+        <p class="intro">joyfully invite you to celebrate the beginning of their forever</p>
+        <h2 class="couple-name">Khushi <span>&</span> Abhisek</h2>
+        <div class="fine-line"></div>
+        <p class="date-large">19 January 2027</p>
+        <p class="place-line">Indore, Madhya Pradesh</p>
+        <a class="scroll-cue" href="#date">SCROLL TO EXPLORE <span>↓</span></a>
+      </section>
+
+      <section class="date-reveal section-pad" id="date">
+        <p class="eyebrow">A DAY TO REMEMBER</p>
+        <h2>Save the date</h2>
+        <p class="muted">A little pull, a lovely reveal.</p>
+        <button class="ribbon" id="revealDate" aria-expanded="false"><span>↓</span> PULL TO REVEAL <span>↓</span></button>
+        <div class="date-frame" id="dateFrame"><span class="small-cap">THE WEDDING DAY</span><strong>19</strong><span>JANUARY · 2027</span></div>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">—</strong><span>DAYS</span></div><div><strong id="hours">—</strong><span>HOURS</span></div><div><strong id="minutes">—</strong><span>MINUTES</span></div><div><strong id="seconds">—</strong><span>SECONDS</span></div>
+        </div>
+        <button class="outline-btn" id="calendarBtn">＋ Add to calendar</button>
+      </section>
+
+      <section class="events section-pad">
+        <p class="eyebrow">THE CELEBRATIONS</p><h2>Wedding festivities</h2>
+        <p class="muted">A few beautiful moments leading to forever.</p>
+        <div class="event-wrap">
+          <button class="arrow" id="prevEvent" aria-label="Previous event">‹</button>
+          <article class="event-card" id="eventCard"><div class="event-icon" id="eventIcon">✿</div><p class="event-number" id="eventNumber">01 / 04</p><h3 id="eventTitle">Haldi</h3><p id="eventDesc">A little sunshine, laughter and golden memories.</p><span class="event-meta">DATE & TIME TO BE ANNOUNCED</span></article>
+          <button class="arrow" id="nextEvent" aria-label="Next event">›</button>
+        </div>
+        <div class="dots" id="eventDots"></div>
+      </section>
+
+      <section class="story section-pad">
+        <p class="eyebrow">LITTLE MOMENTS, BIG LOVE</p><h2>Our story</h2>
+        <p class="muted">A gallery waiting for your favourite memories.</p>
+        <div class="photo-grid">
+          <div class="photo-placeholder tall"><span>PHOTO 01</span><small>Add your favourite picture</small></div>
+          <div class="photo-placeholder"><span>PHOTO 02</span><small>A moment to remember</small></div>
+          <div class="photo-placeholder"><span>PHOTO 03</span><small>One for the album</small></div>
+        </div>
+        <p class="photo-tip">Replace these sample panels with your own photographs in the <b>photos</b> folder.</p>
+      </section>
+
+      <section class="reception section-pad">
+        <div class="reception-card"><span class="ornament">✧</span><p class="eyebrow">AN EVENING OF JOY</p><h2>Reception</h2><p>Join us for an evening of celebration, smiles and togetherness.</p><div class="fine-line"></div><strong>Details to be announced</strong></div>
+      </section>
+
+      <section class="location section-pad">
+        <p class="eyebrow">COME CELEBRATE WITH US</p><h2>Find the venue</h2>
+        <div class="location-card"><div class="map-art">⌖</div><h3>Indore, Madhya Pradesh</h3><p>Venue address will be shared soon.</p><a class="outline-btn link-btn" href="https://www.google.com/maps/search/?api=1&query=Indore%2C%20Madhya%20Pradesh" target="_blank" rel="noopener">Get directions ↗</a><button class="text-btn" id="copyAddress">Copy city name</button></div>
+      </section>
+
+      <footer class="closing section-pad"><div class="ornament">❦</div><p class="eyebrow">WITH LOVE & BLESSINGS</p><h2>We can't wait<br>to celebrate with you.</h2><p>Khushi & Abhisek</p><span class="footer-date">19 · 01 · 2027</span><small>MADE WITH LOVE</small></footer>
+    </div>
+  </main>
+  <audio id="backgroundMusic" loop src="music/song.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
